@@ -1,6 +1,8 @@
 [package]
 name = "oxicuda-cs"
 description = "OxiCUDA: Compressed Sensing, Sparse Recovery, and Low-Rank Matrix Completion"
+categories = ["mathematics", "science", "algorithms"]
+keywords = ["compressed-sensing", "sparse-recovery", "matrix-completion", "gpu", "pure-rust"]
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

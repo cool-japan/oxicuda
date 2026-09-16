@@ -1,6 +1,8 @@
 [package]
 name = "oxicuda-sketch"
 description = "OxiCUDA: Streaming data sketches and sublinear algorithms (HLL, CMS, Bloom, KLL, t-Digest, MinHash, LSH, Reservoir)"
+categories = ["algorithms", "data-structures", "science"]
+keywords = ["hyperloglog", "bloom-filter", "count-min-sketch", "minhash", "gpu"]
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

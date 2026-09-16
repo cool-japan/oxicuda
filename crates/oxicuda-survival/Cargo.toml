@@ -1,6 +1,8 @@
 [package]
 name = "oxicuda-survival"
 description = "OxiCUDA: Survival analysis & time-to-event modelling (KM, NA, Cox PH, AFT, Fine-Gray, RMST, C-index, Brier, DeepSurv)"
+categories = ["science", "algorithms", "mathematics"]
+keywords = ["survival-analysis", "kaplan-meier", "cox-regression", "time-to-event", "gpu"]
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

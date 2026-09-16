@@ -1,6 +1,8 @@
 [package]
 name = "oxicuda-cvx"
 description = "OxiCUDA: Convex Optimization (LP, QP, SOCP, SDP, ADMM, FISTA, prox operators, projections)"
+categories = ["mathematics", "science", "algorithms"]
+keywords = ["convex-optimization", "linear-programming", "admm", "fista", "gpu"]
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

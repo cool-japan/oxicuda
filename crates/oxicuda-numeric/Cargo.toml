@@ -1,6 +1,8 @@
 [package]
 name = "oxicuda-numeric"
 description = "OxiCUDA: Numerical analysis primitives (root finding, quadrature, ODEs, special functions, interpolation, polynomial roots, multi-D cubature)"
+categories = ["mathematics", "science", "algorithms"]
+keywords = ["numerical-analysis", "ode-solver", "quadrature", "root-finding", "gpu"]
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

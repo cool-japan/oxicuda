@@ -1,6 +1,8 @@
 [package]
 name = "oxicuda-tn"
 description = "OxiCUDA: Tensor Networks (MPS/MPO/DMRG/TEBD/PEPS/TT/Tucker/CP)"
+categories = ["science::quantum-computing", "mathematics", "algorithms"]
+keywords = ["tensor-network", "dmrg", "mps", "quantum-simulation", "gpu"]
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

@@ -1,6 +1,8 @@
 [package]
 name = "oxicuda-geom2d"
 description = "OxiCUDA: 2D Computational Geometry (predicates, intersection, hull, triangulation, Voronoi, clipping, spatial indices)"
+categories = ["mathematics", "algorithms", "science"]
+keywords = ["geometry", "triangulation", "voronoi", "convex-hull", "gpu"]
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

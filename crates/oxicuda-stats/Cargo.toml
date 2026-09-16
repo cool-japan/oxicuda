@@ -1,6 +1,8 @@
 [package]
 name = "oxicuda-stats"
 description = "OxiCUDA: Statistical inference, hypothesis testing, and frequentist analysis"
+categories = ["science", "algorithms", "mathematics"]
+keywords = ["hypothesis-test", "anova", "regression", "bootstrap", "gpu"]
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

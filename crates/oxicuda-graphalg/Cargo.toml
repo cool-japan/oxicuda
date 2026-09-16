@@ -1,6 +1,8 @@
 [package]
 name = "oxicuda-graphalg"
 description = "OxiCUDA: Classical graph algorithms (BFS/DFS, shortest paths, MST, max-flow, matching, SCC, centrality, community, TSP, coloring, isomorphism)"
+categories = ["algorithms", "science", "mathematics"]
+keywords = ["graph-algorithms", "shortest-path", "max-flow", "spanning-tree", "gpu"]
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

@@ -1,6 +1,8 @@
 [package]
 name = "oxicuda-manifold"
 description = "OxiCUDA: Manifold Learning, Dimensionality Reduction, and Riemannian Geometry"
+categories = ["science", "algorithms", "mathematics"]
+keywords = ["manifold-learning", "tsne", "umap", "riemannian", "gpu"]
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

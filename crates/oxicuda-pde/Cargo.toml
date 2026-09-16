@@ -1,6 +1,8 @@
 [package]
 name = "oxicuda-pde"
 description = "OxiCUDA: Numerical PDE solvers (FDM, FEM, Spectral, DG, multigrid, time stepping)"
+categories = ["mathematics", "science", "simulation"]
+keywords = ["pde", "finite-element", "finite-difference", "multigrid", "gpu"]
 version.workspace = true
 edition.workspace = true
 rust-version.workspace = true

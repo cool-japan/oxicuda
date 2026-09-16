@@ -9,7 +9,7 @@ license.workspace = true
 homepage = "https://github.com/cool-japan/oxicuda"
 repository.workspace = true
 keywords = ["gpu", "spiking", "snn", "neuromorphic", "pure-rust"]
-categories = ["science", "algorithms"]
+categories = ["science::neuroscience", "algorithms"]
 
 [lints]
 workspace = true

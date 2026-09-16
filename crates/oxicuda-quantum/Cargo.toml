@@ -9,7 +9,7 @@ homepage = "https://github.com/cool-japan/oxicuda"
 repository.workspace = true
 readme = "README.md"
 keywords = ["gpu", "quantum", "quantum-computing", "simulation", "pure-rust"]
-categories = ["science", "simulation"]
+categories = ["science::quantum-computing", "simulation"]
 
 [lints]
 workspace = true
