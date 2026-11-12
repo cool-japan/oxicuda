@@ -45,4 +45,4 @@ println!("Hidden shape: {}, aux_loss: {}", output.hidden.len(), output.aux_loss)
 
 ## License
 
-Apache-2.0 — Copyright 2026 COOLJAPAN OU (Team Kitasan)
+Apache-2.0 — Copyright 2026 COOLJAPAN OU (Team KitaSan)

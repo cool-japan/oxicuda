@@ -41,4 +41,4 @@ er_add(&mut buf, vec![0.1_f32; 32], 0_u32, &mut rng);
 
 ## License
 
-Apache-2.0 — Copyright 2026 COOLJAPAN OU (Team Kitasan)
+Apache-2.0 — Copyright 2026 COOLJAPAN OU (Team KitaSan)

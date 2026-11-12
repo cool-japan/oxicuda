@@ -41,4 +41,4 @@ println!("<ZZ> on Bell state: {ev}"); // should be 1.0
 
 ## License
 
-Apache-2.0 — Copyright 2026 COOLJAPAN OU (Team Kitasan)
+Apache-2.0 — Copyright 2026 COOLJAPAN OU (Team KitaSan)

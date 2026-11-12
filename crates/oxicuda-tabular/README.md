@@ -48,4 +48,4 @@ println!("Quantile-normalized 75: {}", t[0]); // ≈ 0.75
 
 ## License
 
-Apache-2.0 — Copyright 2026 COOLJAPAN OU (Team Kitasan)
+Apache-2.0 — Copyright 2026 COOLJAPAN OU (Team KitaSan)

@@ -43,4 +43,4 @@ let updated = reptile_update(&params, &task_data, n_classes, feat_dim, &cfg).unw
 
 ## License
 
-Apache-2.0 — Copyright 2026 COOLJAPAN OU (Team Kitasan)
+Apache-2.0 — Copyright 2026 COOLJAPAN OU (Team KitaSan)
